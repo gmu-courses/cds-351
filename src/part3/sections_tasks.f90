@@ -1,4 +1,4 @@
-program sections_vs_tasks_demo
+program sections_vs_tasks
     use omp_lib
     implicit none
 
@@ -47,4 +47,4 @@ program sections_vs_tasks_demo
         !$omp end single
     !$omp end parallel
 
-end program sections_vs_tasks_demo
+end program sections_vs_tasks
