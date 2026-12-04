@@ -1,3 +1,7 @@
+!
+! Build:  gfortran -O3 -fopenmp mandelbrot_schedule.f90 -o mandelbrot_schedule.x
+! Run:    OMP_NUM_THREADS=4 ./mandelbrot_schedule.x
+!
 program mandelbrot_schedule
     use, intrinsic :: iso_fortran_env, only: real64, int64
     use omp_lib
